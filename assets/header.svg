@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020308" />
+      <stop offset="100%" stop-color="#060913" />
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333ea" />
+      <stop offset="28%" stop-color="#a855f7" />
+      <stop offset="55%" stop-color="#3b82f6" />
+      <stop offset="80%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="278" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1" />
+  <g>
+    <path d="M0,155 C220,265 430,255 640,115 C810,10 1010,80 1200,250" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.92" />
+    <path d="M0,157 C221.5,264.7 431.5,251.2 642.4,113 C813.3,9.2 1012.4,82.3 1200,248" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.87" />
+    <path d="M0,158.9 C223,264.4 433,247.4 644.8,110.9 C816.7,8.5 1014.8,84.5 1200,246.1" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.82" />
+    <path d="M0,160.9 C224.5,264.1 434.5,243.6 647.3,108.9 C820,7.7 1017.3,86.8 1200,244.1" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.78" />
+    <path d="M0,162.9 C226.1,263.8 436.1,239.8 649.7,106.9 C823.3,7 1019.7,89.1 1200,242.1" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.73" />
+    <path d="M0,164.8 C227.6,263.5 437.6,236.1 652.1,104.8 C826.7,6.2 1022.1,91.4 1200,240.2" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.69" />
+    <path d="M0,166.8 C229.1,263.2 439.1,232.3 654.5,102.8 C830,5.5 1024.5,93.6 1200,238.2" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.65" />
+    <path d="M0,168.8 C230.6,262.9 440.6,228.5 657,100.8 C833.3,4.7 1027,95.9 1200,236.2" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.61" />
+    <path d="M0,170.8 C232.1,262.6 442.1,224.7 659.4,98.8 C836.7,3.9 1029.4,98.2 1200,234.2" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.58" />
+    <path d="M0,172.7 C233.6,262.3 443.6,220.9 661.8,96.7 C840,3.2 1031.8,100.5 1200,232.3" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.54" />
+    <path d="M0,174.7 C235.2,262 445.2,217.1 664.2,94.7 C843.3,2.4 1034.2,102.7 1200,230.3" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.51" />
+    <path d="M0,176.7 C236.7,261.7 446.7,213.3 666.7,92.7 C846.7,1.7 1036.7,105 1200,228.3" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.47" />
+    <path d="M0,178.6 C238.2,261.4 448.2,209.5 669.1,90.6 C850,0.9 1039.1,107.3 1200,226.4" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.44" />
+    <path d="M0,180.6 C239.7,261.1 449.7,205.8 671.5,88.6 C853.3,0.2 1041.5,109.5 1200,224.4" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.41" />
+    <path d="M0,182.6 C241.2,260.8 451.2,202 673.9,86.6 C856.7,-0.6 1043.9,111.8 1200,222.4" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.38" />
+    <path d="M0,184.5 C242.7,260.5 452.7,198.2 676.4,84.5 C860,-1.4 1046.4,114.1 1200,220.5" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.36" />
+    <path d="M0,186.5 C244.2,260.2 454.2,194.4 678.8,82.5 C863.3,-2.1 1048.8,116.4 1200,218.5" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.33" />
+    <path d="M0,188.5 C245.8,259.8 455.8,190.6 681.2,80.5 C866.7,-2.9 1051.2,118.6 1200,216.5" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.31" />
+    <path d="M0,190.5 C247.3,259.5 457.3,186.8 683.6,78.5 C870,-3.6 1053.6,120.9 1200,214.5" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.29" />
+    <path d="M0,192.4 C248.8,259.2 458.8,183 686.1,76.4 C873.3,-4.4 1056.1,123.2 1200,212.6" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.27" />
+    <path d="M0,194.4 C250.3,258.9 460.3,179.2 688.5,74.4 C876.7,-5.2 1058.5,125.5 1200,210.6" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.25" />
+    <path d="M0,196.4 C251.8,258.6 461.8,175.5 690.9,72.4 C880,-5.9 1060.9,127.7 1200,208.6" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.23" />
+    <path d="M0,198.3 C253.3,258.3 463.3,171.7 693.3,70.3 C883.3,-6.7 1063.3,130 1200,206.7" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.22" />
+    <path d="M0,200.3 C254.8,258 464.8,167.9 695.8,68.3 C886.7,-7.4 1065.8,132.3 1200,204.7" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.2" />
+    <path d="M0,202.3 C256.4,257.7 466.4,164.1 698.2,66.3 C890,-8.2 1068.2,134.5 1200,202.7" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.19" />
+    <path d="M0,204.2 C257.9,257.4 467.9,160.3 700.6,64.2 C893.3,-8.9 1070.6,136.8 1200,200.8" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.18" />
+    <path d="M0,206.2 C259.4,257.1 469.4,156.5 703,62.2 C896.7,-9.7 1073,139.1 1200,198.8" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.17" />
+    <path d="M0,208.2 C260.9,256.8 470.9,152.7 705.5,60.2 C900,-10.5 1075.5,141.4 1200,196.8" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.16" />
+    <path d="M0,210.2 C262.4,256.5 472.4,148.9 707.9,58.2 C903.3,-11.2 1077.9,143.6 1200,194.8" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.15" />
+    <path d="M0,212.1 C263.9,256.2 473.9,145.2 710.3,56.1 C906.7,-12 1080.3,145.9 1200,192.9" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.15" />
+    <path d="M0,214.1 C265.5,255.9 475.5,141.4 712.7,54.1 C910,-12.7 1082.7,148.2 1200,190.9" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.15" />
+    <path d="M0,216.1 C267,255.6 477,137.6 715.2,52.1 C913.3,-13.5 1085.2,150.5 1200,188.9" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.14" />
+    <path d="M0,218 C268.5,255.3 478.5,133.8 717.6,50 C916.7,-14.2 1087.6,152.7 1200,187" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.14" />
+    <path d="M0,220 C270,255 480,130 720,48 C920,-15 1090,155 1200,185" stroke="url(#ribbonGrad)" stroke-width="1" stroke-opacity="0.14" />
+  </g>
+</svg>
